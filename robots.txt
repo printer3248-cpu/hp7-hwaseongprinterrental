@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://hwaseongprinterrental.hp7.co.kr/sitemap.xml
+
+#DaumWebMasterTool:5d9a03187f05bd256abd74b102b53b27387353e890187ccbb9458831ef60eb67:ubzIveTGtsxhBV8rQHuYmA==
